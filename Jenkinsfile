@@ -9,6 +9,11 @@ pipeline {
 
     stages {
 
+        stage('Debug') {
+            steps {
+                sh 'ls -la package-lock.json'
+            }
+        }
         stage('Build Single-Stage') {
             steps {
                 sh '''
